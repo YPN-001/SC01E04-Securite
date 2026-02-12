@@ -75,7 +75,8 @@ Pour savoir si nous avont triompé de cette malédiction (Décrépitude curse lv
 
 - Disponibilité des services : Vérifier si 100% des partages réseaux (NAS) sont à nouveau montés sur les postes clients
 
-- Intégrité des données : Aucun fichier corrompu après le test cheksum ? <br>(```sha256sum nom_du_fichier.xxx```)
+- Intégrité des données : Aucun fichier corrompu après le test cheksum ? <br>(```sha256sum nom_du_fichier.xxx``` pour générer l'empreinte)<br>
+(```sha256sum -c nom_du_fichier.sha256``` pour vérifier l'empreinte automatiquement en local avec le nouveau fichier)
 
 - Connectivité : Le portail Wi-Fi authentifie à nouveau les 500 utilisateurs (Le portail a été purifié ! 500 héros ont franchi les portes de Sanctuary)
 
